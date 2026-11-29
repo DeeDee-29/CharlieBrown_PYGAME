@@ -1,6 +1,9 @@
 # CharlieBrown_PYGAME
 Welcome to the Charlie Brown Christmas Game "Holiday Defender"
 
+# Game Description
+Fun game to increase holiday spirit. Stocked with Charlie Brown, Sally Brown, a pricy shop and evil enemies called peons that want to ruin the holiday spirit forever. Kill these peons and save Christmas!
+
 # Main Menu Image
 
 ![screen shot of main menu](Main_menu_image.png)
