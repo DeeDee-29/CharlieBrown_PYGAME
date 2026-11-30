@@ -8,6 +8,14 @@ Fun game to increase holiday spirit. Stocked with Charlie Brown, Sally Brown, a 
 
 ![screen shot of main menu](Main_menu_image.png)
 
+# Dungeon Image
+
+![screen shot of dungeon](dungeon.png)
+
+# Shop Image
+
+![screen shot of shop](shop.png)
+
 # How to play
 
 1) Clone this repository
